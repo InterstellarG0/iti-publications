@@ -1,0 +1,14 @@
+# ITI public decision ledger
+
+Append new entries; corrections reference prior IDs. Git history provides change traceability, not tamper-proof storage. Private evidence stays private. OBS = observation; AI/SI = suggestion; HYP = hypothesis; EVD = evidence; DEC = authorized decision; DIS = dissent; REV = revision.
+
+| ID | Date | Type | Authority | Record | Evidence/status |
+|---|---|---|---|---|---|
+| DEC-20261209-001 | Dec 9 | DEC | Founder | Defer Metricool | Founder instruction; manual distribution |
+| DEC-20261209-002 | Dec 9 | DEC | Founder | Approve batch 018 | Approval only; no platform receipt |
+| DEC-20261210-001 | Dec 10 | DEC | Founder | Approve batch 019 | Approval only; no platform receipt |
+| DEC-20261211-001 | Dec 11 | DEC | Founder | Use AI/SI prospectively | Historical titles preserved |
+| DEC-20261212-001 | Dec 12 | DEC | Founder | Reconcile publication repository | Authorized audit; no automatic social publication |
+| OBS-20261212-001 | Dec 12 | OBS | Assistant | Inventory 75 files, 57 Markdown; 145 relative references resolve | GitHub tree and Markdown scan before this ledger |
+
+Future entries: ID, date/time, classification, contributor, scope, source reference, reasoning, uncertainty, dissent, authority, status, supersedes. Never convert a proposal into a founder decision without authorization. See [continuity record](../research/2026-12-12-continuity-reconciliation.md).
