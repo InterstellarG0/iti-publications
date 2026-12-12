@@ -8,7 +8,7 @@ Provide a public entry point into ITI's research questions, organizational found
 
 ## What the public will see
 - ITI's general mission: explore decentralized, portable, educational and resilient technology systems
-- A catalog of 118 candidate **research topics** (ITI-RP-001–118), not completed papers
+- A catalog of 119 candidate **research topics** (ITI-RP-001–119), not completed papers
 - A transparent research workflow and publication-status vocabulary
 - A contribution and inquiry policy
 
@@ -42,7 +42,7 @@ These preliminary notes publish specific methods and questions, not validated fi
 
 - [Market Drawdowns and Trigger Hypotheses](research/2026-11-14-market-drawdowns-and-trigger-hypotheses.md)
 
-See [release history](CHANGELOG.md). The 118-topic candidate inventory remains distinct from these published notes.
+See [release history](CHANGELOG.md). The 119-topic candidate inventory remains distinct from these published notes.
 
 ## Everyday Lessons
 
@@ -101,3 +101,7 @@ Includes inspiration credit and source link for Lauren Tan (@poteto), the founde
 ## Reflections: The Subfolders of Life
 
 [Read the collection](reflections/README.md) or [use the starter guide](reflections/starter-guide.md). Five selected founder reflections cover the hundred-year horizon, corrections, personal project libraries, plain language and contributor credit, and recognition. These are attributed perspectives and educational adaptations, not measured outcomes or an exhaustive archive review. Existing licensing applies; private source records remain private.
+
+## December 12 continuity update
+
+[Publication and editorial reconciliation through December 12](research/2026-12-12-continuity-reconciliation.md). Current inventory: 119 candidate topics. Earlier dated counts remain historical. Prepared carousel derivatives are not completed manuscripts or verified platform publications. Prospective editorial terminology: AI/SI.
