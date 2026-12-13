@@ -1,5 +1,11 @@
 # Publication history
 
+## 2026-12-13 — ITI Precision Prompting v0.1.0
+
+- Published the founder-directed, AI/SI-assisted development methodology, crediting xQc's Rage Prompting and related inspiration from Lauren Tan (@poteto).
+- Added a reusable activation prompt, swarm coordination guidance, iterative evidence gates, a fictional inventory example and handoff requirements.
+- Linked the methodology from the public README and research methodology. No new candidate research ID, private product details, comparative validation or social-media publication claimed. Existing licensing terms remain unchanged.
+
 ## 2026-11-18 — Human-AI delegation and the rest binary
 
 - Added two working research notes from the everyday lessons series: the listing bottleneck in human-AI delegation (Nov 18) and the rest binary (Nov 17).
