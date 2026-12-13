@@ -33,3 +33,7 @@ Publish selected general questions and approved concept descriptions. Keep exact
 
 ## December 12 continuity procedure
 Use AI/SI terminology prospectively; preserve historical source titles. Record observations, suggestions, hypotheses, evidence, authorized decisions, dissent and revisions separately. Link consequential public decisions in the [decision ledger](governance/DECISION-LEDGER.md). Maintain separate prepared, approved, scheduled and published states; publication requires a platform receipt or explicitly attributed confirmation. Do not publish private source material. The ledger is a documentation mechanism, not evidence of scientific validation.
+
+## ITI Precision Prompting
+
+For AI/SI-assisted implementation, see [ITI Precision Prompting v0.1.0](PRECISION-PROMPTING.md): bounded development loops, independent review where supported, explicit invariants, adversarial and regression testing, measurable acceptance criteria and human approval. It complements rather than replaces the research workflow; no comparative effectiveness is claimed.
