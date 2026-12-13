@@ -66,6 +66,10 @@ The following introductions are concepts, not available rental offers or validat
 ## What remains private
 Unpublished manuscripts, private notes, internal handoffs, AI transcripts, logs, test data, budgets, unreleased operational plans, sensitive designs, and personal information are not included. The public topic index is not a publication of underlying working drafts.
 
+## ITI Precision Prompting
+
+[Read the public methodology — v0.1.0](PRECISION-PROMPTING.md). An AI/SI-assisted development workflow inspired by xQc's Rage Prompting, emphasizing creative ambition, precise constraints, swarm development where supported, adversarial testing, measured iteration and evidence-based acceptance without the yelling. Includes a reusable activation prompt and handoff template. This is a working method, not a validated comparative performance claim or a product announcement.
+
 ## Research method
 Capture → Classify → Investigate → Outline → Draft → Critically Review → Verify → Publish → Revise.
 
