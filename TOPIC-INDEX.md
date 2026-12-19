@@ -1,6 +1,6 @@
 # ITI Candidate Research Topic Index
 
-The 119 entries below are **ITI-RP** candidate research topics, not published manuscripts. The original 98 entries retain their source inventory status. Entries 099–118 are the candidate additions prepared on November 10 and authorized for public catalog release on November 12, 2026. All are cataloged as Idea; this does not describe the maturity of every related private draft.
+The 127 entries below are **ITI-RP** candidate research topics, not published manuscripts. The original 98 entries retain their source inventory status. Entries 099–118 are the candidate additions prepared on November 10 and authorized for public catalog release on November 12, 2026. Entries 120–127 were added December 18, 2026 as public-safe research abstractions. All are cataloged as Idea; this does not describe the maturity of every related private draft.
 
 | ID | Discipline | Candidate topic | Inventory status |
 |---|---|---|---|
@@ -124,9 +124,18 @@ The 119 entries below are **ITI-RP** candidate research topics, not published ma
 | ITI-RP-118 | Product Specifications | Portable Gaming and Astrophotography Workstations | Idea |
 | ITI-RP-119 | Psychology and Ethics | Positive Psychological Operation: Constructive Influence, Human Agency and Multiplanetary Orientation | Idea |
 
+| ITI-RP-120 | Gaming and Education | Offline-First Persistent Space Civilization Simulations | Idea |
+| ITI-RP-121 | Economics | Sustainable Player Reward and Contribution Economies | Idea |
+| ITI-RP-122 | Psychology and Ethics | Consent-Based Immersive Familiar-Place Reconstruction | Idea |
+| ITI-RP-123 | AI and Knowledge | Human-Controlled AI Development and Regression Testing | Idea |
+| ITI-RP-124 | AI and Knowledge | Knowledge Library Orientation and Evidence Literacy | Idea |
+| ITI-RP-125 | Space and Infrastructure | Distributed Community Astronomy Observation Networks | Idea |
+| ITI-RP-126 | Humanitarian | Transitional Housing and Community Care Coordination | Idea |
+| ITI-RP-127 | Economics | Accountable Multi-Agent Trading System Evaluation | Idea |
+
 ## Count and scope
 
-Updated: 2026-11-26. **119 candidate catalog entries: 98 original + 20 November 12 additions + 1 November 26 addition.** This counts research directions, not completed papers, independent discoveries, or validated findings. The published notes linked below are related outputs and are not added again to the topic count.
+Updated: 2026-12-18. **127 candidate catalog entries: 98 original + 20 November 12 additions + 1 November 26 addition + 8 December 18 additions.** This counts research directions, not completed papers, independent discoveries, or validated findings. The published notes linked below are related outputs and are not added again to the topic count.
 
 The expansion was reconciled against the original list as narrower applications or distinct workstreams within existing themes. Related subjects remain cross-referenced rather than presented as unrelated inventions. Private source inventory synchronization is separate; this release updates the public catalog only.
 
@@ -256,4 +265,22 @@ No new research IDs. Catalog remains 118. Lesson 03 remains outline-only.
 |---|---|---|
 | ITI-RP-119 | 003, 020, 040, 084, 085, 086, 116 | Founder-proposed Positive Psychological Operation (PPO) philosophy: constructive pattern interruption, evidence-based orientation, public education, voluntary participation, and independent capability |
 
-[ITI-RP-119 working concept record](research/2026-11-26-positive-psychological-operation-working-concept.md) preserves the original terminology and discussion. This is an **Idea**, not a finished paper, verified psychological intervention, or approved slide deck. Earlier historical references to 118 topics remain unchanged as dated records. Current catalog total: **119**.
+[ITI-RP-119 working concept record](research/2026-11-26-positive-psychological-operation-working-concept.md) preserves the original terminology and discussion. This is an **Idea**, not a finished paper, verified psychological intervention, or approved slide deck. Earlier historical references to 118 topics remain unchanged as dated records. Catalog total at November 26 release: **119**.
+
+
+## December 18 candidate reconciliation
+
+All additions are research questions, not product announcements, clinical findings, investment advice, or validated outcomes. Existing IDs remain unchanged. Private implementations, personal records, commercial terms and unreleased project identities are excluded. Related public development methods should be cross-referenced rather than duplicated.
+
+| Added ID | Related IDs | Scope distinction |
+|---|---|---|
+| ITI-RP-120 | 042, 092, 115 | Persistent simulation and progression under intermittent connectivity |
+| ITI-RP-121 | 060, 061, 114 | Funding, fraud resistance and payout feasibility without income guarantees |
+| ITI-RP-122 | 035, 083, 104, 117 | Distinguishing mapped environments, recollection and generated imagery; voluntary nonclinical exploration |
+| ITI-RP-123 | 016, 098, 116 | Versioned prompting, acceptance criteria, independent review and rollback |
+| ITI-RP-124 | 017, 084, 100, 116 | Teaching readers to distinguish observation, AI suggestion and human decision |
+| ITI-RP-125 | 043, 050, 051 | Coordinated observations, calibration and provenance across sites |
+| ITI-RP-126 | 074, 078, 079, 080 | Voluntary service coordination, privacy and feasibility of modular support |
+| ITI-RP-127 | 055, 059, 116 | Simulation, risk limits, independent review and failure containment; no return claims |
+
+Current catalog total: **127**. Immersive familiar-place research is separate from space simulation; any clinical application requires qualified oversight, consent, ethics review and evidence. Generated scenes must not be represented as factual memories. External technology study is limited to public observation and appropriately licensed materials; no partnership or affiliation is implied. /si
