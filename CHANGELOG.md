@@ -1,5 +1,9 @@
 # Publication history
 
+## 2026-12-18 — Publication review
+
+- [Indexed 77 files and checked local links](PUBLICATION-REVIEW.md). Recorded outstanding batch approvals and conflicting kit numbers.
+
 ## 2026-12-13 — ITI Precision Prompting v0.1.0
 
 - Published the founder-directed, AI/SI-assisted development methodology, crediting xQc's Rage Prompting and related inspiration from Lauren Tan (@poteto).

@@ -3,6 +3,8 @@
 **Organization:** Interstellar Technologies Initiative, LLC  
 **Date:** 2026-11-15
 
+[December 18 publication review](PUBLICATION-REVIEW.md) covers batch approvals, the kit numbering conflict and the complete file inventory.
+
 ## Purpose
 Provide a public entry point into ITI's research questions, organizational foundations, and editorial methodology. This publication is informational: it does not assert scientific validation, product readiness, or partnerships.
 
