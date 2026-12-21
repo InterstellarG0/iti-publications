@@ -1,5 +1,10 @@
 # ITI Research Library — Public Foundations v0.10
 
+<!-- iti-readme-front-door -->
+![ITI Publications: Start with one useful thing.](.github/iti-readme-banner.svg)
+
+**[Start here](START-HERE.md) · [Year-end notes](research/2026-year-end/README.md) · [Topic index](TOPIC-INDEX.md)**
+
 **Organization:** Interstellar Technologies Initiative, LLC  
 **Date:** 2026-11-15
 
