@@ -5,12 +5,14 @@
 
 [December 18 publication review](PUBLICATION-REVIEW.md) covers batch approvals, the kit numbering conflict and the complete file inventory.
 
+**New here? [Start with three things you can read or try](START-HERE.md).** The [year-end working notes](research/2026-year-end/README.md) are now available.
+
 ## Purpose
 Provide a public entry point into ITI's research questions, organizational foundations, and editorial methodology. This publication is informational: it does not assert scientific validation, product readiness, or partnerships.
 
 ## What the public will see
 - ITI's general mission: explore decentralized, portable, educational and resilient technology systems
-- A catalog of 119 candidate **research topics** (ITI-RP-001–119), not completed papers
+- A [catalog of 127 candidate **research topics**](TOPIC-INDEX.md), not completed papers
 - A transparent research workflow and publication-status vocabulary
 - A contribution and inquiry policy
 
@@ -44,7 +46,7 @@ These preliminary notes publish specific methods and questions, not validated fi
 
 - [Market Drawdowns and Trigger Hypotheses](research/2026-11-14-market-drawdowns-and-trigger-hypotheses.md)
 
-See [release history](CHANGELOG.md). The 119-topic candidate inventory remains distinct from these published notes.
+See [release history](CHANGELOG.md). The candidate inventory remains distinct from these published notes.
 
 ## Everyday Lessons
 

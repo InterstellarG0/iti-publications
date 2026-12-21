@@ -11,4 +11,6 @@ Append new entries; corrections reference prior IDs. Git history provides change
 | DEC-20261212-001 | Dec 12 | DEC | Founder | Reconcile publication repository | Authorized audit; no automatic social publication |
 | OBS-20261212-001 | Dec 12 | OBS | Assistant | Inventory 75 files, 57 Markdown; 145 relative references resolve | GitHub tree and Markdown scan before this ledger |
 
+| DEC-20261221-001 | Dec 21 | DEC | Founder | Publish year-end public-safe working notes and Start Here to this repository | GitHub release of notes only; not social distribution, publication of private archives, or release of an unreleased game |
+
 Future entries: ID, date/time, classification, contributor, scope, source reference, reasoning, uncertainty, dissent, authority, status, supersedes. Never convert a proposal into a founder decision without authorization. See [continuity record](../research/2026-12-12-continuity-reconciliation.md).
