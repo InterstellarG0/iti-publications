@@ -22,6 +22,9 @@ Provide a public entry point into ITI's research questions, organizational found
 - A contribution and inquiry policy
 
 ## Published notes
+
+- [Interstellar Medical Solutions • Dream #5 under ITI](research/2026-12-22-interstellar-medical.md) — December 22, 2026 · Service profile and handoff research question (ITI-RP-074)
+
 These preliminary notes publish specific methods and questions, not validated findings.
 
 - [Operational Discernment: Questions, Resources, and Reassessment](research/2026-11-11-operational-discernment.md)
