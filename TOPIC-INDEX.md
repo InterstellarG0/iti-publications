@@ -164,6 +164,9 @@ The expansion was reconciled against the original list as narrower applications 
 
 ## Related published notes
 
+- [Interstellar Medical Solutions • Dream #5 under ITI](research/2026-12-22-interstellar-medical.md) — December 22, 2026 · Service profile and handoff research question (ITI-RP-074)
+
+
 These releases develop selected questions from the inventory; they do not promote all related candidate manuscripts to Published or Verified.
 
 | Published note | Related candidate IDs | Release status |
