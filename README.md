@@ -23,6 +23,8 @@ Provide a public entry point into ITI's research questions, organizational found
 
 ## Published notes
 
+- [Hemispheric Security Through Civilian Protection and Creative Infrastructure](research/2026-12-30-hemispheric-security-civilian-creative-infrastructure.md) — December 30 · public policy proposal and phased civilian Kit 001 plan (unevaluated)
+
 - [Gaming, learning and opportunity — evidence pathway](research/2026-12-30-gaming-education-evidence-pathway.md) — December 30 · RP-033–039 working synthesis
 - [Cross-project research reconciliation](research/2026-12-30-cross-project-reconciliation.md) — December 30 · public-safe continuity and research questions
 
