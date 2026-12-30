@@ -1,5 +1,11 @@
 # Publication history
 
+## 2026-12-30 — Reconciliation follow-up
+
+- Recovered Dec 13 and Dec 16 lesson titles from archive cover slides, clarified the Dec 12 original versus later alternate title and documented remaining distribution uncertainty.
+- [Audited 38 ZIP archives](research/2026-12-30-foundry-archive-audit.md), representing all 18 batch dates plus Dec 18 research variants. Distinct checked fingerprints recorded; missing originals/revisions identified, not replaced.
+- Recovered [founder-approved November 13 stable kit identifiers](governance/KIT-NUMBERING.md) and linked historical artwork exception without renumbering it.
+
 ## 2026-12-30 — Foundry and cross-project reconciliation
 
 - Reconciled the preparation sequence RP-022–039, carrying forward unresolved earlier approval/distribution evidence and kit numbering without inventing receipts. [Continuity register](research/2026-12-30-continuity-reconciliation.md).

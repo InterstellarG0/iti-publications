@@ -23,7 +23,7 @@ The reviewed tree contains no later batch record. No December carousel JPEGs are
 
 ## Kit numbering needs a founder decision
 
-The drafts assign [002 to the workstation](drafts/kit-002-portable-creative-workstation.md) and [003 to gaming](drafts/kit-003-gaming-streaming.md). The [November 14 artwork](communications/2026-11-14-three-kit-concept-artwork.md) reverses those assignments. Use the product names alongside IDs until the founder confirms which numbering to use for future releases.
+The drafts assign [002 to the workstation](drafts/kit-002-portable-creative-workstation.md) and [003 to gaming](drafts/kit-003-gaming-streaming.md). The [November 14 artwork](communications/2026-11-14-three-kit-concept-artwork.md) reverses those assignments. At this historical review use the product names alongside IDs until the founder confirms which numbering to use for future releases. **December 30 clarification:** the [founder-approved November 13 convention](governance/KIT-NUMBERING.md) was recovered; it governs future references unless explicitly superseded. Artwork remains unchanged.
 
 ## Inventory at 59f80cc
 

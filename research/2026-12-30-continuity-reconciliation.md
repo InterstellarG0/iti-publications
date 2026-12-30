@@ -9,8 +9,8 @@
 | 009–011 | Founder previously reported scheduling | Platform receipts |
 | 012–017 | Prepared | Distribution receipts or updated status |
 | 018–019 (Dec 9–10) | Historically approved | Platform receipts; prior approvals do not authorize later batches |
-| 020–021 (Dec 11–12) | Prepared | Distribution receipts; unresolved Dec 12 lesson-title discrepancy |
-| Kit 002/003 | Conflicting historical assignments | Founder decision; use descriptive product names meanwhile |
+| 020–021 (Dec 11–12) | Prepared | Distribution receipts; title provenance clarified below |
+| Kit 002/003 | Historical artwork exception identified; original founder-approved convention recovered | Use [stable concept mapping](../governance/KIT-NUMBERING.md); no later permanent revision recovered |
 
 ## Recovered sequence
 
@@ -18,10 +18,10 @@ All rows below are **prepared / distribution unverified** unless separately note
 
 | Date (Dec 2026) | Batch / research | Companion everyday lesson | Record note |
 |---|---|---|---|
-| 13 | 022 · The Ant and Lady Justice | Title not independently recovered | Earlier preparation record |
+| 13 | 022 · The Ant and Lady Justice | Be Fair Before You Judge | Original lesson cover and prior delivery record; v1.1 attachments unavailable |
 | 14 | 023 · Ancient Wisdom, Modern Discernment | Learn From the Past | Caption record; separate Sandy Hook remembrance reported posted on X by founder; no independent receipt |
 | 15 | 024 · Christ Bot Scripture-Centered AI Architecture | Check Before You Trust | Research v1.1 corrects public-page status; architecture improvements proposed |
-| 16 | 025 · Ethiopian Orthodox Scripture and the KJV | Title not independently recovered | Named batch ZIP, preview and caption artifacts recorded |
+| 16 | 025 · Ethiopian Orthodox Scripture and the KJV | Understand Before You Disagree | Lesson cover verified; caption/source TXT not recovered |
 | 17 | 026 · Comparative Religious Reasoning: The Quran and the Bible | Compare Like for Like | Caption record |
 | 18 | 027 · Before Abraham: Civilization and Historical Chronology in the Levant | Build Something That Lasts | Use revised Levant v1.2; earlier versions superseded for review, not erased; Jericho in present-day Palestine distinguished from ancient political geography |
 | 19 | 028 · Historical Presence, Territorial Claims and Modern Sovereignty | Progress Without Burnout | Caption record; distinguish historical presence from legal sovereignty |
@@ -41,7 +41,7 @@ Next candidate in sequence: **ITI-RP-040 · Youth Social Media Literacy and Mark
 
 ## Archive and workflow
 
-- The named original carousel ZIPs, separate preview JPEGs, captions and source TXT files are maintained outside this public repository in the founder's Library. Earlier batch/version evidence is incomplete; do not claim every historical archive has been freshly reopened. For Batches 035–039 the saved verification records identify two distinct seven-JPEG archives and checks at creation. This reconciliation inspected available caption/source records, not all historic platform or ZIP delivery receipts.
+- The named original carousel ZIPs, separate preview JPEGs, captions and source TXT files are maintained outside this public repository in the founder's Library. The [follow-up ZIP audit](2026-12-30-foundry-archive-audit.md) reopens 38 distinct ZIP files, covering all 18 batch dates (RP-022–039) with an available research and lesson archive, plus alternate Dec 18 research versions. Two Dec 13 v1.1 attachments and the Dec 16 caption/source TXT remain unrecovered. ZIP checks do not establish current recipient access or distribution.
 - Preserve source filenames, revision history and provenance. This register is a public derivative; unpublished manuscripts, captions, private Library links, personal data and unapproved assets stay outside GitHub. No private asset is released by this reconciliation.
 - Founder-directed manual workflow: 0800 Eastern research; 1800 weekday lesson or 1200 weekends/no-school days; ABSS winter break Dec 21–31 informed the later December drafts. These are editorial times, not scheduled publication. The former 0500 auto-preparation was paused at founder direction; manual preparation only while paused. Metricool remains deferred.
 - Seven 1080 × 1080 JPEGs per carousel. Alternate red/black/gold in two-day blocks (Dec 9 gold; Dec 29–30 gold). Topic ID and separate swipe/page markers. Exact three-line footer:
@@ -57,3 +57,10 @@ Next candidate in sequence: **ITI-RP-040 · Youth Social Media Literacy and Mark
 ## Scope of the reconciliation
 
 The [gaming and education evidence pathway](2026-12-30-gaming-education-evidence-pathway.md) and [cross-project reconciliation](2026-12-30-cross-project-reconciliation.md) collect public-safe research questions and evidence distinctions from the recent work. The existing December 21 working notes, December 22 medical profile and December 27 diplomatic-relief summary remain intact. No social posting, scheduling, approval request, paid action, or automatic resumption is authorized by this register.
+
+## Follow-up resolution — December 30
+
+- Dec 12 RP-021: original morning review and the existing Dec 12 continuity record identify **Turn Your Ideas Into Action**. A later assistant-selected alternative **Think Before You Delegate** also appeared that day, without founder guidance. Use the original title as the historical register reference and retain the later alternative as an unconfirmed draft. Neither is established as the actual distributed version; no original package or platform receipt was recovered.
+- Dec 13 and Dec 16 companion titles recovered from lesson covers; see row corrections and [archive audit](2026-12-30-foundry-archive-audit.md).
+- The November 13 founder-approved kit convention is recovered; the subsequent posting-artwork exception does not by itself supersede it. See [kit numbering](../governance/KIT-NUMBERING.md).
+- A targeted public X index search did not locate matching batch post URLs or independent receipts. That is not proof of absence. Preserve founder-reported scheduling of batches 009–011 and the Dec 14 remembrance as reported; all other unresolved distributions remain unverified. No platform connection, Metricool action, scheduling or distribution performed.

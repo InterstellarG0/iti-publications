@@ -16,6 +16,8 @@ Each image states “Concept • Not yet available.” These are illustrative co
 ## Numbering provenance
 The supplied November 14 artwork labels gaming/streaming as 002 and the creative workstation as 003. November 13 concept drafts used the opposite mapping. This archive preserves the new artwork exactly and records its labels for this posting set; earlier drafts remain historical and should not be treated as matching these image numbers. A permanent numbering-rule revision is not asserted by this posting record.
 
+December 30 archival clarification: the [November 13 founder-approved convention](../governance/KIT-NUMBERING.md) has been recovered. Use it prospectively unless superseded by a documented founder decision; the artwork and posting order above remain unchanged.
+
 ## Artwork
 ### Kit 001 — The Observatory
 ![ITI Kit 001 concept: portable astronomy and astrophotography equipment in protective cases.](assets/iti-kit-001-observatory.webp)

@@ -8,7 +8,7 @@
 **Organization:** Interstellar Technologies Initiative, LLC  
 **Date:** 2026-11-15
 
-[December 30 continuity reconciliation](research/2026-12-30-continuity-reconciliation.md) records the recovered Foundry sequence through RP-039, outstanding distribution evidence and revised manual workflow. The [December 18 publication review](PUBLICATION-REVIEW.md) remains the historical inventory and kit numbering record.
+[December 30 continuity reconciliation](research/2026-12-30-continuity-reconciliation.md) records the recovered Foundry sequence through RP-039, outstanding distribution evidence and revised manual workflow. The [December 30 archive audit](research/2026-12-30-foundry-archive-audit.md) records checked ZIP fingerprints, and the [recovered kit numbering rule](governance/KIT-NUMBERING.md) clarifies the old artwork labels. The [December 18 publication review](PUBLICATION-REVIEW.md) remains a historical snapshot.
 
 **New here? [Start with three things you can read or try](START-HERE.md).** The [year-end working notes](research/2026-year-end/README.md) are now available.
 

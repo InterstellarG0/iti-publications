@@ -16,4 +16,7 @@ Append new entries; corrections reference prior IDs. Git history provides change
 | DEC-20261228-001 | Dec 28 | DEC | Founder | Stop 0500 automatic Foundry preparation; continue manual workflow | Founder directive; no authorization to distribute, schedule, or resume Metricool |
 | DEC-20261230-001 | Dec 30 | DEC | Founder | Reconcile publications repository from available conversations, batch records and related public project evidence | Public-safe archival reconciliation only; preserve private sources and pending approvals/distribution evidence |
 
+| DEC-20261113-RECOVERED-001 | Nov 13 (recovered Dec 30) | DEC | Founder | Stable kit concept IDs 001 astronomy/gaming, 002 creative workstation, 003 gaming/streaming; build suffixes and new concepts from 004 | Recovered dated founder-approved numbering record; [public summary](KIT-NUMBERING.md); Nov 14 artwork exception retained |
+| REV-20261230-002 | Dec 30 | REV | Archival review | Recovered missing lesson titles; clarified RP-021 competing title and kit convention, verified 38 ZIPs | [Continuity follow-up](../research/2026-12-30-continuity-reconciliation.md) and [ZIP audit](../research/2026-12-30-foundry-archive-audit.md); distribution and unavailable revisions still open |
+
 Future entries: ID, date/time, classification, contributor, scope, source reference, reasoning, uncertainty, dissent, authority, status, supersedes. Never convert a proposal into a founder decision without authorization. See [continuity record](../research/2026-12-12-continuity-reconciliation.md).
