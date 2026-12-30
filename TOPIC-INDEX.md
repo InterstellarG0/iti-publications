@@ -164,6 +164,8 @@ The expansion was reconciled against the original list as narrower applications 
 
 ## Related published notes
 
+- [Hemispheric Security Through Civilian Protection and Creative Infrastructure](research/2026-12-30-hemispheric-security-civilian-creative-infrastructure.md) — December 30, 2026 · civilian education and humanitarian-access policy proposal; no new candidate ID or verified deployment.
+
 - [Interstellar Medical Solutions • Dream #5 under ITI](research/2026-12-22-interstellar-medical.md) — December 22, 2026 · Service profile and handoff research question (ITI-RP-074)
 
 
