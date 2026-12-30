@@ -1,5 +1,9 @@
 # Publication history
 
+## 2026-12-30 — Civilian creative-infrastructure proposal
+
+- Published [Hemispheric Security Through Civilian Protection and Creative Infrastructure](research/2026-12-30-hemispheric-security-civilian-creative-infrastructure.md), a sourced civilian policy proposal and phased local-to-international feasibility plan. No new candidate ID, government partnership, funding, physical deployment or social distribution is claimed.
+
 ## 2026-12-30 — Reconciliation follow-up
 
 - Recovered Dec 13 and Dec 16 lesson titles from archive cover slides, clarified the Dec 12 original versus later alternate title and documented remaining distribution uncertainty.
