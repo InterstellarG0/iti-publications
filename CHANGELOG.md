@@ -1,5 +1,12 @@
 # Publication history
 
+## 2026-12-30 — Foundry and cross-project reconciliation
+
+- Reconciled the preparation sequence RP-022–039, carrying forward unresolved earlier approval/distribution evidence and kit numbering without inventing receipts. [Continuity register](research/2026-12-30-continuity-reconciliation.md).
+- Added [gaming and education evidence pathway](research/2026-12-30-gaming-education-evidence-pathway.md) and [cross-project working notes](research/2026-12-30-cross-project-reconciliation.md); distinguished documented prototypes and research from independently measured results.
+- Updated navigation and public decision ledger. Preserved existing December 21 year-end notes, December 22 medical profile and December 27 diplomatic-relief summary; those were earlier commits, not new releases today.
+- Candidate count remains 127; no unpublished assets, private records, scheduling, or social distribution.
+
 ## 2026-12-18 — Publication review
 
 - [Indexed 77 files and checked local links](PUBLICATION-REVIEW.md). Recorded outstanding batch approvals and conflicting kit numbers.

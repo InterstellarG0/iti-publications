@@ -13,4 +13,7 @@ Append new entries; corrections reference prior IDs. Git history provides change
 
 | DEC-20261221-001 | Dec 21 | DEC | Founder | Publish year-end public-safe working notes and Start Here to this repository | GitHub release of notes only; not social distribution, publication of private archives, or release of an unreleased game |
 
+| DEC-20261228-001 | Dec 28 | DEC | Founder | Stop 0500 automatic Foundry preparation; continue manual workflow | Founder directive; no authorization to distribute, schedule, or resume Metricool |
+| DEC-20261230-001 | Dec 30 | DEC | Founder | Reconcile publications repository from available conversations, batch records and related public project evidence | Public-safe archival reconciliation only; preserve private sources and pending approvals/distribution evidence |
+
 Future entries: ID, date/time, classification, contributor, scope, source reference, reasoning, uncertainty, dissent, authority, status, supersedes. Never convert a proposal into a founder decision without authorization. See [continuity record](../research/2026-12-12-continuity-reconciliation.md).

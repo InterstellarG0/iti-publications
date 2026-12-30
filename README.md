@@ -8,7 +8,7 @@
 **Organization:** Interstellar Technologies Initiative, LLC  
 **Date:** 2026-11-15
 
-[December 18 publication review](PUBLICATION-REVIEW.md) covers batch approvals, the kit numbering conflict and the complete file inventory.
+[December 30 continuity reconciliation](research/2026-12-30-continuity-reconciliation.md) records the recovered Foundry sequence through RP-039, outstanding distribution evidence and revised manual workflow. The [December 18 publication review](PUBLICATION-REVIEW.md) remains the historical inventory and kit numbering record.
 
 **New here? [Start with three things you can read or try](START-HERE.md).** The [year-end working notes](research/2026-year-end/README.md) are now available.
 
@@ -22,6 +22,9 @@ Provide a public entry point into ITI's research questions, organizational found
 - A contribution and inquiry policy
 
 ## Published notes
+
+- [Gaming, learning and opportunity — evidence pathway](research/2026-12-30-gaming-education-evidence-pathway.md) — December 30 · RP-033–039 working synthesis
+- [Cross-project research reconciliation](research/2026-12-30-cross-project-reconciliation.md) — December 30 · public-safe continuity and research questions
 
 - [Interstellar Medical Solutions • Dream #5 under ITI](research/2026-12-22-interstellar-medical.md) — December 22, 2026 · Service profile and handoff research question (ITI-RP-074)
 

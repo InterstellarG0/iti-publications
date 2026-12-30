@@ -1,5 +1,7 @@
 # Publication review · December 18, 2026 (Eastern)
 
+**Historical snapshot:** see the [December 30 reconciliation](research/2026-12-30-continuity-reconciliation.md) for Batches 022–039 and outstanding distribution evidence. The 119-topic count below describes the earlier inventory; the current catalog contains 127 candidates.
+
 The [December 12 review](research/2026-12-12-continuity-reconciliation.md) left the file inventory and link check open. At commit `59f80cc`, all 154 relative Markdown file references resolved to tracked paths. The primary [catalog](TOPIC-INDEX.md) lists 001–119 once each in order. These checks cover local files and numbering only. External sources and platform delivery remain unverified.
 
 Since that review, ITI added [Precision Prompting v0.1.0](PRECISION-PROMPTING.md) on December 13. It is a methodology entry. The candidate count stays at 119.
